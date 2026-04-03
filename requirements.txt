@@ -1,0 +1,5 @@
+discord.py
+python-dotenv
+aiosqlite
+tzdata; sys_platform == 'win32'
+dateparser
